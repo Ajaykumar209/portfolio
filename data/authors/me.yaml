@@ -1,0 +1,139 @@
+
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+avatar: me.png
+
+name:
+  display: Venkata Ajay Kumar Boddupalli
+  given: venkata Ajay kumar
+  family: Boddupalli
+  alternate: ''
+  pronunciation: ''
+  pronouns: he/him
+
+role: Electrical Design Engineer
+
+bio: |
+  Electrical Design Engineer with a B.Tech in Electrical and Electronics Engineering.
+  Working in electrical design with experience in electrical panel engineering,
+  AutoCAD Electrical, eBASE documentation, and PLC programming.
+  Interested in Protection and Control systems, electrical protection schemes,
+  and substation engineering.
+
+affiliations:
+  - name: MCore Technologies Pvt Ltd
+
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/venkata-ajay-kumar-boddupalli-bbb986304
+    label: LinkedIn
+
+  - icon: at-symbol
+    url: "https://mail.google.com/mail/?view=cm&fs=1&to=venkataajaykumar1515@gmail.com&su=Professional%20Inquiry"
+    label: Email
+
+interests:
+  - Electrical Design Engineering
+  - Protection and Control Panels
+  - Substation Engineering
+  - Power Systems
+
+education:
+  - degree: B.Tech in Electrical and Electronics Engineering
+    institution: Geethanjali Institute of Science and Technology
+    date_start: "Aug 2021"
+    date_end: "May 2025"
+    summary: "80.65% / 8.26 CGPA"
+
+  - degree: Intermediate in MPC
+    institution: KAC Government Junior College
+    date_start: "June 2019"
+    date_end: "April 2021"
+    summary: "70.2%"
+
+  - degree: SSC
+    institution: MCH High School
+    date_start: "June 2018"
+    date_end: "March 2019"
+    summary: "7.3 GPA"
+    
+experience:
+  - role: Electrical Design Engineer
+    org: MCore Technologies Pvt Ltd
+    location: Bengaluru, India
+    date_start: "Sep 2025"
+    date_end: "present"
+    summary: |
+     Employed by MCore Technologies Pvt Ltd and deputed to Omterra, working directly with the Omterra project team on high-voltage electrical engineering projects.
+
+      Involved in the design and engineering of Protection and Control Panels for substations up to 400 kV.
+
+      Key Responsibilities:
+      - Protection and Control Panel design for HV substations.
+      - AutoCAD Electrical schematic and wiring diagram preparation.
+      - Protection relay and IED integration.
+      - CT and PT circuit design and engineering.
+      - Circuit breaker control, interlocking and trip circuit schemes.
+      - eBASE documentation and as-built drawing preparation.
+      - Coordination with project teams for engineering deliverables.
+
+  - role: Graduate Engineering Trainee
+    org: MCoreta
+    date_start: "Jan 2025"
+    date_end: "Aug 2026"
+    summary: |
+      Completed 6 months of offline technical training.
+
+      Training Areas:
+      - AutoCAD Electrical
+      - LV and MV Panel Design
+      - PLC Programming
+      - eBASE Software
+      - Electrical Schematics and Wiring Diagrams
+
+skills:
+  - name: Electrical Design
+    items:
+      - label: AutoCAD Electrical
+        level: 4
+      - label: eBASE
+        level: 4
+      - label: PLC Programming
+        level: 3
+  - name: Protection and Control
+    items:
+      - label: Line Protection
+        level: 4
+      - label: Transformer Protection
+        level: 4
+      - label: Buscoupler Protection
+        level: 5
+      - label: Bus Section Protection
+        level: 5
+
+languages:
+  - name: Telugu
+    level: 5
+    label: Native
+  - name: English
+    level: 4
+    label: Professional
+  - name: Hindi
+    level: 3
+    label: Professional
+awards:
+  - title: NPTEL Elite Certificate
+    awarder: NPTEL
+    date: "2024"
+    summary: |
+      Achieved Elite certification in an NPTEL course.
+      ![NPTEL Elite Certificate](/media/nptel.png)
+
+  - title: "AutoCAD Electrical Internship Certificate"
+    awarder: "HIEE"
+    date: "2025-01"
+    summary: |
+      Successfully completed an internship in AutoCAD Electrical, gaining practical knowledge of electrical design and drafting.
+
+      ![AutoCAD Electrical Internship Certificate](/images/certificates/autocad-electrical-certificate.jpg)
