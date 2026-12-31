@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Electric Vehicle | </title>
+    <link>https://github.com/Ajaykumar209/protflio.git/tags/electric-vehicle/</link>
+      <atom:link href="https://github.com/Ajaykumar209/protflio.git/tags/electric-vehicle/index.xml" rel="self" type="application/rss+xml" />
+    <description>Electric Vehicle</description>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 01 Jan 2024 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://github.com/Ajaykumar209/protflio.git/media/icon_hu_cd51c91342a84ed6.png</url>
+      <title>Electric Vehicle</title>
+      <link>https://github.com/Ajaykumar209/protflio.git/tags/electric-vehicle/</link>
+    </image>
+    
+    <item>
+      <title>Power Quality Improved EV Charger with Bridgeless Cuk Converter</title>
+      <link>https://github.com/Ajaykumar209/protflio.git/projects/ev-charger/</link>
+      <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
+      <guid>https://github.com/Ajaykumar209/protflio.git/projects/ev-charger/</guid>
+      <description>&lt;h2 id=&#34;project-overview&#34;&gt;Project Overview&lt;/h2&gt;
+&lt;p&gt;Designed an EV battery charging system using a Bridgeless Cuk Converter to improve input power quality and power factor.&lt;/p&gt;
+&lt;h2 id=&#34;circuit-diagram&#34;&gt;Circuit Diagram&lt;/h2&gt;
+&lt;p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure  &gt;
+  &lt;div class=&#34;flex justify-center	&#34;&gt;
+    &lt;div class=&#34;w-full&#34; &gt;&lt;img src=&#34;https://github.com/Ajaykumar209/protflio.git/images/projects/ev-charger.jpg&#34; alt=&#34;EV Charger Project&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;/figure&gt;
+&lt;/p&gt;
+&lt;h2 id=&#34;key-features&#34;&gt;Key Features&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Bridgeless Cuk Converter topology.&lt;/li&gt;
+&lt;li&gt;Power Factor Correction (PFC).&lt;/li&gt;
+&lt;li&gt;Constant Current (CC) and Constant Voltage (CV) charging.&lt;/li&gt;
+&lt;li&gt;Reduction of input current harmonics.&lt;/li&gt;
+&lt;li&gt;Power quality improvement based on IEC 61000-3-2 considerations.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;project-domain&#34;&gt;Project Domain&lt;/h2&gt;
+&lt;p&gt;Electrical and Electronics Engineering – Academic Project.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>
