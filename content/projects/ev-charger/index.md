@@ -12,11 +12,14 @@ tags:
   - Power Quality
 ---
 
+# Power Quality Improved EV Charger with Bridgeless Cuk Converter
+
 ## Project Overview
 
 Designed an EV battery charging system using a Bridgeless Cuk Converter to improve input power quality and power factor.
 
 ## Circuit Diagram
+
 ![EV Charger Project](/images/projects/ev-charger.jpg)
 
 ## Key Features
