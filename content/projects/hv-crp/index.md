@@ -23,6 +23,7 @@ Involved in electrical design and engineering activities for high-voltage substa
 The work includes protection schemes, relay and IED integration, CT and PT circuits, circuit breaker control, interlocking schemes, and engineering documentation.
 
 ## HV Panels
+
 ![HV Substation Protection and Control Panel](/images/projects/hv-protection.jpg)
 
 ## Key Areas of Work
@@ -58,7 +59,7 @@ The work includes protection schemes, relay and IED integration, CT and PT circu
 
 ### GREENS 400 kV Substation
 
-<mark>Project Status: Ongoing</mark>
+**Project Status: Ongoing**
 
 - Currently involved in Protection and Control Panel engineering activities.
 - Supporting project engineering and documentation activities.
